@@ -36,8 +36,8 @@ describe('DashboardComponent', () => {
   });
 
   describe('zygardenImages', () => {
-    it('has 5 images', () => {
-      expect(component.zygardenImages.length).toBe(5);
+    it('has 4 images', () => {
+      expect(component.zygardenImages.length).toBe(4);
     });
 
     it('first image links to zygarden.gg', () => {

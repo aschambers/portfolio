@@ -15,26 +15,25 @@ export class DashboardComponent {
   replayLoaded = signal(false);
 
   zygardenImages: CarouselImage[] = [
-    { src: 'assets/images/zygarden.png', alt: 'Zygarden homepage', link: 'https://zygarden.gg' },
     {
-      src: 'assets/images/zygardenstandings.png',
-      alt: 'Zygarden standings',
-      link: 'https://zygarden.gg/tournaments/player/0194c8b7-1a2d-4c27-b085-ea70db59edb7/tournament/019b70ab-a9ed-490d-8443-1b90e57c7a91',
+      src: 'assets/images/zygardentrainerhub.png',
+      alt: 'Zygarden trainer hub',
+      link: 'https://zygarden.gg',
+    },
+    {
+      src: 'assets/images/zygardentournamenthome.png',
+      alt: 'Zygarden tournament home',
+      link: 'https://zygarden.gg/tournaments/community/019cddbb-5a32-439c-9465-9bd39a4566b2/tournament/019e5d13-927a-495b-8026-b6988e48fe22',
     },
     {
       src: 'assets/images/zygardenbracket.png',
-      alt: 'Zygarden Arbor League bracket',
-      link: 'https://zygarden.gg/tournaments/player/01994393-6c31-43d7-8e16-ca5c0bc991a0/tournament/019ccda7-3f4d-4ed9-968e-373cc279a6e2?isPublic=true',
+      alt: 'Zygarden Tussle Summer Cup bracket',
+      link: 'https://zygarden.gg/tournaments/community/019ce118-e847-4e9d-9830-260da60b6152/tournament/019da4da-decc-4e92-8ce3-8b759ecaaccb?isPublic=true',
     },
     {
-      src: 'assets/images/zygardenpreciouspaths.png',
-      alt: 'Zygarden Precious Paths tournament',
-      link: 'https://zygarden.gg/tournaments/player/0194c8b7-1a2d-4c27-b085-ea70db59edb7/tournament/019b70ab-a9ed-490d-8443-1b90e57c7a91',
-    },
-    {
-      src: 'assets/images/zygardenpreciouspathsbracket.png',
-      alt: 'Zygarden Precious Paths bracket',
-      link: 'https://zygarden.gg/tournaments/player/0194c8b7-1a2d-4c27-b085-ea70db59edb7/tournament/019b70ab-a9ed-490d-8443-1b90e57c7a91',
+      src: 'assets/images/zygardentournamentstandings.png',
+      alt: 'Zygarden standings',
+      link: 'https://zygarden.gg/tournaments/community/019cddbb-5a32-439c-9465-9bd39a4566b2/tournament/019e5d13-927a-495b-8026-b6988e48fe22',
     },
   ];
 }
